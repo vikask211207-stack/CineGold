@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineGold | Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1>CineGold Admin</h1>
+        
+        <a href="index.html">Back to Home</a>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <main class="admin-container">
+
+        <h2>Admin Dashboard</h2>
+        <p>Manage and monitor movie ticket bookings.</p>
+
+        <section class="admin-stats">
+            <div class="admin-card">
+                <h3>Total Bookings</h3>
+                <p id="totalBookings">0</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Total Revenue</h3>
+                <p id="totalRevenue">₹0</p>
+            </div>
+
+            <div class="admin-card">
+                <h3>Confirmed Bookings</h3>
+                <p id="confirmedBookings">0</p>
+            </div>
+        </section>
+
+        <h2>All Bookings</h2>
+
+        <div class="table-container">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Customer</th>
+                        <th>Movie</th>
+                        <th>Theatre</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Seats</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookingTableBody">
+                    <tr>
+                        <td colspan="10">Loading bookings...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+<!-- BOOKING DETAILS POPUP -->
+<div id="bookingModal" class="booking-modal">
+    <div class="booking-modal-content">
+
+        <button class="close-modal"
+            onclick="closeBookingDetails()">×</button>
+
+        <h2>Booking Details</h2>
+
+        <div id="bookingDetailsContent">
+            Loading...
+        </div>
+
+    </div>
+</div>
+
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

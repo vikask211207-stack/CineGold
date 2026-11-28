@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Details | CineGold</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>CineGold</h2>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <main class="customer-page">
+        <h1>Customer Details</h1>
+        <p>Enter your details to confirm your booking.</p>
+
+        <form id="customerForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required maxlength="100"
+                   placeholder="Enter your name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required maxlength="150"
+                   placeholder="Enter your email">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" required
+                   pattern="[0-9]{10}" maxlength="10"
+                   placeholder="10-digit phone number">
+
+            <div id="bookingSummary"></div>
+
+            <button type="submit" id="confirmBtn">
+                Confirm Booking
+            </button>
+        </form>
+
+        <p id="formMessage"></p>
+    </main>
+
+    <script src="js/customer.js"></script>
+</body>
+</html>

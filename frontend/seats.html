@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Seats | CineGold</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>CineGold</h2>
+        <a href="index.html">Home</a>
+    </nav>
+
+    <main class="seat-page">
+        <h1>Select Your Seats</h1>
+        <p>Choose your preferred seats below.</p>
+
+        <div class="screen">SCREEN</div>
+
+        <div class="seat-legend">
+            <span><i class="legend-box available"></i> Available</span>
+            <span><i class="legend-box selected"></i> Selected</span>
+            <span><i class="legend-box booked"></i> Booked</span>
+        </div>
+
+        <div id="seatContainer" class="seat-container">
+            Loading seats...
+        </div>
+
+        <div class="booking-summary">
+            <h3>Your Selection</h3>
+            <p>Selected seats: <span id="selectedSeats">None</span></p>
+            <p>Total seats: <span id="seatCount">0</span></p>
+            <button id="continueBtn" disabled>Continue</button>
+        </div>
+
+        <p id="message"></p>
+    </main>
+
+    <script src="js/seats.js"></script>
+</body>
+</html>
